@@ -1,0 +1,4 @@
+interface:
+  display_name: "通用软件开发顾问"
+  short_description: "协助软件项目收敛需求、评估架构与工具、实现功能并验证交付"
+  default_prompt: "请使用 $software-dev-advisor 结合项目现状评估本轮目标、关键取舍与验收条件。"
